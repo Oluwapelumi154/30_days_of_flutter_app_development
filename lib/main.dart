@@ -7,7 +7,9 @@ import 'package:_30_days_of_flutter_app_development/Widgets/dismissable.dart';
 import 'package:_30_days_of_flutter_app_development/Widgets/drawer.dart';
 import 'package:_30_days_of_flutter_app_development/Widgets/dropdown.dart';
 import 'package:_30_days_of_flutter_app_development/Widgets/form.dart';
+import 'package:_30_days_of_flutter_app_development/Widgets/image_picker.dart';
 import 'package:_30_days_of_flutter_app_development/Widgets/snackbar.dart';
+import 'package:_30_days_of_flutter_app_development/Widgets/tab_bar.dart';
 import 'package:_30_days_of_flutter_app_development/utils/colors.dart';
 import 'package:flutter/material.dart';
 
@@ -25,10 +27,10 @@ class MyApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       title: 'Flutter Demo',
       theme: ThemeData(
-        brightness: Brightness.light,
+        brightness: Brightness.dark,
         primaryColor: AppColors.bgColors,
       ),
-      home: const DebitCardWidget(),
+      home: const ImagePickerWidget(),
     );
   }
 }
